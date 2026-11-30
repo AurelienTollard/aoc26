@@ -1,6 +1,17 @@
-[package]
-name = "aoc26"
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+default-members = ["crates/solutions"]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
 
-[dependencies]
+[workspace.dependencies]
+aoc = { path = "crates/aoc" }
+aoc-macros = { path = "crates/aoc-macros" }
+inventory = "0.3"
+clap = { version = "4", features = ["derive"] }
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }

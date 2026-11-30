@@ -1,0 +1,9 @@
+// Zed tasks: open a dayNN.rs file, then `task: spawn` (alt-shift-t) and pick one.
+[
+    {
+        "label": "aoc: run current day",
+        "command": "cargo run -q -- $(echo $ZED_STEM | tr -dc 0-9)",
+        "cwd": "$ZED_WORKTREE_ROOT",
+        "reveal": "always",
+    },
+]

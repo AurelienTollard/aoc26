@@ -1,0 +1,11 @@
+[package]
+name = "solutions"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "aoc"
+path = "src/main.rs"
+
+[dependencies]
+aoc.workspace = true
